@@ -30,3 +30,14 @@ Object used to define the properties that can be set on a GmapsContextMenu.
 | ---- | ---- |
 | registerOpenForMap _optional_ | **Type**: boolean _optional_ <br> **Default**: true <br><br> Whether this context menu should be opened by the map on `rightclick`. |
 | registerCloseForMap _optional_ | **Type**: boolean _optional_ <br> **Default**: true <br><br> Whether this context menu should be closed by the map on `click`. |
+
+## GmapsContext object
+Meta object that stores each of the `GmapsContextMenu`s and provides additional option(s).
+
+```js
+GmapsContext.setSetting("setting", "value");
+```
+
+| Setting | Detail |
+| ---- | ---- |
+| registerCloseForEverything | **Type**: boolean _optional_ <br> **Default**: true <br><br> Registers every `GmapsContextMenu` made to be closed on `click` by every map, marker, shape referenced in every other `GmapsContextMenu`. When enabled, this allows every open context menu to close when a `click` occurs outside every open context menu. | 
