@@ -12,7 +12,7 @@ An overlay that looks like a bubble and is often connected to the map or a marke
 ### Constructor
 | Constructor | Detail |
 | ---- | ---- |
-| GmapsContextMenu | GmapsContextMenu([map, opts]) <br><br> **Parameters**: <br> <ul><li>**map**: google.maps.Map _required_</li><li>**opts**: GmapsContextMenu options _optional_</li></ul> |
+| GmapsContextMenu | GmapsContextMenu([map, settings]) <br><br> **Parameters**: <br> <ul><li>**map**: google.maps.Map _required_</li><li>**opts**: GmapsContextMenu settings _optional_</li></ul> |
 
 ### Methods
 | Method | Detail |
@@ -23,13 +23,23 @@ An overlay that looks like a bubble and is often connected to the map or a marke
 | updateOptions | Rebuilds the context menu content |
 | close | Closes the context menu |
 
-## GmapsContextMenu options
-Object used to define the properties that can be set on a GmapsContextMenu.
+## GmapsContextMenu settings
+Object used to define the properties that can be set on a `GmapsContextMenu`.
 
 | Property | Detail |
 | ---- | ---- |
-| registerOpenForMap _optional_ | **Type**: boolean _optional_ <br> **Default**: true <br><br> Whether this context menu should be opened by the map on `rightclick`. |
-| registerCloseForMap _optional_ | **Type**: boolean _optional_ <br> **Default**: true <br><br> Whether this context menu should be closed by the map on `click`. |
+| registerOpenForMap | **Type**: boolean _optional_ <br> **Default**: true <br><br> Whether this context menu should be opened by the map on `rightclick`. |
+| registerCloseForMap | **Type**: boolean _optional_ <br> **Default**: true <br><br> Whether this context menu should be closed by the map on `click`. |
+| options | **Type** Array[GmapsContextMenu option] <br><br> Options displayed in the context menu. |
+
+## GmapsContextMenu option
+Object to customize a clickable text option displayed in the `GmapsContextMenu`. 
+
+| Property | Detail |
+| ---- | ---- |
+| text | **Type**: boolean _required_ <br><br> The text displayed for the menu item. |
+| showWhen | **Type**: function() _optional_ <br><br> A function returning boolean for whether to display this option on right click |
+| onclick | **Type**: function(latLng) _required_ <br><br> A function with an argument that returns `{lat, lng}` for the position the context menu is opened when the option is clicked. |
 
 ## GmapsContext object
 Meta object that stores each of the `GmapsContextMenu`s and provides additional option(s).
