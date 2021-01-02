@@ -12,16 +12,16 @@ An overlay that looks like a bubble and is often connected to the map or a marke
 ### Constructor
 | Constructor | Detail |
 | ---- | ---- |
-| GmapsContextMenu | GmapsContextMenu([map, settings]) <br><br> **Parameters**: <br> <ul><li>**map**: google.maps.Map _required_</li><li>**opts**: GmapsContextMenu settings _optional_</li></ul> |
+| GmapsContextMenu | GmapsContextMenu([map, settings]) <br><br> **Parameters**: <br> <ul><li>**map**: google.maps.Map _required_</li><li>**settings**: GmapsContextMenu settings _optional_</li></ul> |
 
 ### Methods
 | Method | Detail |
 | ---- | ---- |
-| registerFor | Registers the element for both opening and closing the context menu |
-| registerOpenFor | Registers the element to open the context menu on `rightclick` |
-| registerCloseFor | Registers the element to close the context menu on `click` | 
-| updateOptions | Rebuilds the context menu content |
-| close | Closes the context menu |
+| registerFor([mapOrShape]) | **Arguments**: <br> <ul><li>**mapOrShape**: Map, Marker, or Shape _required_</li></ul> Registers the element for both opening and closing the context menu |
+| registerOpenFor([mapOrShape]) | **Arguments**: <br> <ul><li>**mapOrShape**: Map, Marker, or Shape _required_</li></ul> Registers the element to open the context menu on `rightclick` |
+| registerCloseFor([mapOrShape]) | **Arguments**: <br> <ul><li>**mapOrShape**: Map, Marker, or Shape _required_</li></ul> Registers the element to close the context menu on `click` | 
+| updateOptions() | **Arguments**: <br> <ul><li>**None**</li></ul> Rebuilds the context menu content |
+| close() | **Arguments**: <br> <ul><li>**None**</li></ul> Closes the context menu |
 
 ## GmapsContextMenu settings
 Object used to define the properties that can be set on a `GmapsContextMenu`.
